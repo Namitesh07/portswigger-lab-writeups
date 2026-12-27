@@ -25,3 +25,7 @@ The first lab showed me why a default folder alone can’t restrict file access.
 My preferred design is to give each product image an ID and let the server map it to an approved file. To test that design, I’d check both sides of the rule. A customer should get the right product image, and a private file should stay private even if it has the same name or extension.
 
 *This index covers the five Practitioner labs. I completed the Apprentice lab separately.*
+
+## Portfolio summary
+
+I learned how decoding a filename after validation can expose files outside the image directory. I would map image IDs to approved files on the server and verify that each resolved path stays inside that directory.
