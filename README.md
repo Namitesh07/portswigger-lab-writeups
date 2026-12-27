@@ -16,10 +16,24 @@
 
 ## WebSockets Vulnerabilities
 
+### Apprentice
+
+| # | My writeup | PortSwigger |
+| --- | --- | --- |
+| 01 | [Manipulating WebSocket messages to exploit vulnerabilities](apprentice/websockets-vulnerabilities/01-manipulating-websocket-messages.md) | [Open lab](https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities) |
+
+### Practitioner
+
 | # | Academy lab | My writeup |
 | --- | --- | --- |
 | 01 | [Manipulating the WebSocket handshake to exploit vulnerabilities](https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities) | Pending |
 | 02 | [Cross-site WebSocket hijacking](https://portswigger.net/web-security/websockets/cross-site-websocket-hijacking/lab) | Pending |
+
+## Apprentice labs
+
+| Topic | Writeups published | Status |
+| --- | --- | --- |
+| [WebSockets Vulnerabilities](apprentice/websockets-vulnerabilities/) | 1 / 1 | Completed |
 
 ## Practitioner labs
 
