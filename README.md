@@ -13,6 +13,7 @@ That’s what I’m practising here. For each Practitioner lab I’ll write down
 | Topic | Writeups published | Status |
 | --- | :---: | --- |
 | [Path Traversal](practitioner/path-traversal/) | 5 / 5 | Completed |
+| [WebSockets Vulnerabilities](practitioner/websockets-vulnerabilities/) | 0 / 2 | In progress |
 
 I’m starting with the shorter topics. Each topic has an index with links to the original labs and my notes as I publish them.
 
