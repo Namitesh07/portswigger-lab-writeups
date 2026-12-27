@@ -12,7 +12,7 @@ That’s what I’m practising here. For each Practitioner lab I’ll write down
 
 | Topic | Writeups published | Status |
 | --- | :---: | --- |
-| [Path Traversal](practitioner/path-traversal/) | 4 / 5 | In progress |
+| [Path Traversal](practitioner/path-traversal/) | 5 / 5 | Completed |
 
 I’m starting with the shorter topics. Each topic has an index with links to the original labs and my notes as I publish them.
 
