@@ -1,17 +1,11 @@
-[← All writeups](../README.md) · [Academy lab catalogue](https://portswigger.net/web-security/all-labs)
+[← All writeups](../README.md) · [Practitioner topics](../practitioner/)
 
-# Apprentice labs
+# Apprentice topics
 
-I completed PortSwigger’s Apprentice learning path and found more Apprentice labs outside it. I’m working through those labs by topic and adding my notes here as I go.
+I’m working through the Apprentice labs in PortSwigger’s [All labs catalogue](https://portswigger.net/web-security/all-labs). Each topic starts with a question I want to answer.
 
-## Topic progress
-
-| Topic | Writeups published | Status |
-| --- | --- | --- |
-| [WebSockets Vulnerabilities](websockets-vulnerabilities/) | 1 / 1 | Completed |
-
-## WebSockets Vulnerabilities
-
-| # | My writeup | PortSwigger |
-| --- | --- | --- |
-| 01 | [Manipulating WebSocket messages to exploit vulnerabilities](websockets-vulnerabilities/01-manipulating-websocket-messages.md) | [Open lab](https://portswigger.net/web-security/websockets/lab-manipulating-messages-to-exploit-vulnerabilities) |
+| Topic | Question |
+| --- | --- |
+| [Cross-site scripting](cross-site-scripting/) | What changes when the same input appears in different parts of a page? |
+| [SQL injection](sql-injection/) | How can a database query affect what a user sees or which account they access? |
+| [WebSockets](websockets-vulnerabilities/) | How does a chat message appear in another person’s browser? |
