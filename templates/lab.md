@@ -1,32 +1,32 @@
-<!-- Copy this file into the topic folder. Replace the prompts, remove unused sections and link the finished note from the topic index. -->
-[← Topic index](./)
+<!-- Save this note in its difficulty and topic folder. Replace the title, link and difficulty. Keep only the sections that fit the lab. -->
+<!-- Add a relative link back to the topic once this file is in its destination folder. -->
 
 # [Lab title]
 
-[Original lab](https://portswigger.net/web-security/all-labs) · **Practitioner** · Completed [day month year]
+[Original lab](https://portswigger.net/web-security/all-labs) · **[Difficulty]**
 
 ## What I expected
 
-What feature was I looking at? What did I expect the application to allow?
+What was the feature supposed to do? What should the application have checked?
 
-## What I saw in Burp Suite
+## What I observed
 
-Which tool did I use? Describe one observation from normal use and the difference that mattered. Explain what the evidence showed.
+What did I see in Burp Suite or in the browser? Which detail supports my conclusion, and what does it leave open?
 
-<!-- Only include sanitised evidence from the authorised lab. Remove session cookies, tokens, personal details and temporary lab identifiers. -->
+<!-- Use only confirmed observations. Remove temporary lab hostnames, credentials, cookies, session identifiers and personal data. -->
 
 ## Where I got stuck
 
-Which assumption slowed me down? If I used a hint or walkthrough, what did it help me understand?
+What assumption did I reconsider? If a hint or walkthrough helped, what did it clarify?
 
 ## Why it happened
 
-What did the application trust? What could go wrong as a result, and what did I actually confirm in the lab?
+How did the application handle the input? Which security check failed, and what was the impact in this lab?
 
 ## How I’d prevent it
 
-Describe the change that would address the cause and one test that would verify the fix.
+What would I change? How would I verify that the fix protects the application while keeping normal behaviour intact?
 
 ## What I’ll remember
 
-What would I look for earlier next time?
+What question would I ask earlier next time?
