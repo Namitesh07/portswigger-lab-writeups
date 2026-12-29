@@ -6,6 +6,10 @@
 
 In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websocket-messages.md), a message from one person reached another person’s browser. The part I want to understand better is how a browser decides whether to display a value as text or interpret it as part of the page.
 
+## Writeups
+
+- [Reflected XSS into HTML context with nothing encoded](01-reflected-xss-html-context.md)
+
 ## What I’m looking for
 
 I’ll follow a value from the original input to the point where it appears on the page. A product name might appear in a heading, an HTML attribute or a script. Each context has different rules for handling the same text safely.
