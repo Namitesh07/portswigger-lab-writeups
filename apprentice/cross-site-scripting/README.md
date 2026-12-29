@@ -9,6 +9,7 @@ In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websoc
 ## Writeups
 
 - [Reflected XSS into HTML context with nothing encoded](01-reflected-xss-html-context.md)
+- [Stored XSS into HTML context with nothing encoded](02-stored-xss-html-context.md)
 
 ## What I’m looking for
 
