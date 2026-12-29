@@ -11,6 +11,7 @@ In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websoc
 - [Reflected XSS into HTML context with nothing encoded](01-reflected-xss-html-context.md)
 - [Stored XSS into HTML context with nothing encoded](02-stored-xss-html-context.md)
 - [DOM XSS in `document.write` sink using source `location.search`](03-dom-xss-document-write-location-search.md)
+- [DOM XSS in `innerHTML` sink using source `location.search`](04-dom-xss-innerhtml-location-search.md)
 
 ## What I’m looking for
 
