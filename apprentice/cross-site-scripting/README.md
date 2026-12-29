@@ -14,6 +14,7 @@ In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websoc
 - [DOM XSS in `innerHTML` sink using source `location.search`](04-dom-xss-innerhtml-location-search.md)
 - [DOM XSS in jQuery anchor `href` attribute sink using `location.search` source](05-dom-xss-jquery-href-location-search.md)
 - [DOM XSS in jQuery selector sink using a `hashchange` event](06-dom-xss-jquery-selector-hashchange.md)
+- [Reflected XSS into attribute with angle brackets HTML-encoded](07-reflected-xss-attribute-angle-brackets-encoded.md)
 
 ## What I’m looking for
 
