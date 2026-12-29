@@ -4,7 +4,7 @@
 
 **Apprentice**
 
-In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websocket-messages.md), a message from one person reached another person’s browser. The part I want to understand better is how a browser decides whether to display a value as text or interpret it as part of the page.
+In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websocket-messages.md), a customer’s message reached a support agent’s browser. These labs helped me understand how the same piece of text can behave differently in a heading, a form field, a link or a script.
 
 ## Writeups
 
@@ -18,8 +18,14 @@ In the [WebSocket chat lab](../websockets-vulnerabilities/01-manipulating-websoc
 - [Stored XSS into anchor `href` attribute with double quotes HTML-encoded](08-stored-xss-anchor-href-double-quotes-encoded.md)
 - [Reflected XSS into a JavaScript string with angle brackets HTML encoded](09-reflected-xss-javascript-string.md)
 
-## What I’m looking for
+## What I learned
 
-I’ll follow a value from the original input to the point where it appears on the page. A product name might appear in a heading, an HTML attribute or a script. Each context has different rules for handling the same text safely.
+The clearest lesson for me came from comparing three uses of the same search term. The results heading needs text, the form needs an attribute value, and the tracker may only need to record that a search happened.
+
+The comment labs added another question. Who reads this value later? A saved comment can appear safely in the author’s view and still cause trouble if another page handles it differently. I’d include the reader’s view in a regression test and check both what appears on screen and what the browser does when a link is followed.
 
 [OWASP guide to preventing cross-site scripting](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
+
+## Portfolio summary
+
+I learned to trace user input through HTML, URLs and JavaScript to understand how the browser interprets it. I’d use text-only rendering, validate link destinations and keep user data out of executable code.
