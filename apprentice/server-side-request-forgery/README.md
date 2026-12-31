@@ -9,6 +9,7 @@ When I check stock, my browser asks the shop a question and the shop contacts an
 ## Writeups
 
 - [Basic SSRF against the local server](01-basic-ssrf-against-the-local-server.md)
+- [Basic SSRF against another back-end system](02-basic-ssrf-against-another-back-end-system.md)
 
 ## What I learned
 
