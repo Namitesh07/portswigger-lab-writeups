@@ -6,6 +6,7 @@ I’m working through the Apprentice labs in PortSwigger’s [All labs catalogue
 
 | Topic | Question |
 | --- | --- |
+| [Cross-site request forgery](cross-site-request-forgery/) | How does a shop protect an email change when the browser is already signed in? |
 | [Cross-site scripting](cross-site-scripting/) | What changes when the same input appears in different parts of a page? |
 | [SQL injection](sql-injection/) | How can a database query affect what a user sees or which account they access? |
 | [WebSockets](websockets-vulnerabilities/) | How does a chat message appear in another person’s browser? |
