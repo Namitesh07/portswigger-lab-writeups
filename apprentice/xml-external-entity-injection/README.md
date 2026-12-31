@@ -9,6 +9,7 @@ A stock checker expects a product ID and a store ID. Before the shop can use eit
 ## Writeups
 
 - [Exploiting XXE using external entities to retrieve files](01-xxe-using-external-entities-to-retrieve-files.md)
+- [Exploiting XXE to perform SSRF attacks](02-exploiting-xxe-to-perform-ssrf.md)
 
 ## What I learned
 
