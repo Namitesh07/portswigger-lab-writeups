@@ -12,3 +12,4 @@ I’m working through the Apprentice labs in PortSwigger’s [All labs catalogue
 | [Cross-site scripting](cross-site-scripting/) | What changes when the same input appears in different parts of a page? |
 | [SQL injection](sql-injection/) | How can a database query affect what a user sees or which account they access? |
 | [WebSockets](websockets-vulnerabilities/) | How does a chat message appear in another person’s browser? |
+| [XML external entity injection](xml-external-entity-injection/) | How could checking a product’s stock reveal the contents of a server file? |
