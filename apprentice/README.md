@@ -10,6 +10,7 @@ I’m working through the Apprentice labs in PortSwigger’s [All labs catalogue
 | [Cross-origin resource sharing](cross-origin-resource-sharing/) | Which other pages can read my account details while I’m signed in? |
 | [Cross-site request forgery](cross-site-request-forgery/) | How does a shop protect an email change when the browser is already signed in? |
 | [Cross-site scripting](cross-site-scripting/) | What changes when the same input appears in different parts of a page? |
+| [Server-side request forgery](server-side-request-forgery/) | Who chooses which service the shop contacts when I check stock? |
 | [SQL injection](sql-injection/) | How can a database query affect what a user sees or which account they access? |
 | [WebSockets](websockets-vulnerabilities/) | How does a chat message appear in another person’s browser? |
 | [XML external entity injection](xml-external-entity-injection/) | How could checking a product’s stock reveal the contents of a server file? |
