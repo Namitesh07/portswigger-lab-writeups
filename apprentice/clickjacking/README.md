@@ -10,6 +10,7 @@ A click can reach a genuine button while the user believes they’re choosing so
 
 - [Basic clickjacking with CSRF token protection](01-basic-clickjacking-with-csrf-token-protection.md)
 - [Clickjacking with form input data prefilled from a URL parameter](02-clickjacking-prefilled-form-input.md)
+- [Clickjacking with a frame buster script](03-clickjacking-with-a-frame-buster-script.md)
 
 ## What I learned
 
