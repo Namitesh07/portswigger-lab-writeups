@@ -9,6 +9,7 @@ When I sign in to a shop, I expect its account page to show my details. CORS let
 ## Writeups
 
 - [CORS vulnerability with basic origin reflection](01-cors-basic-origin-reflection.md)
+- [CORS vulnerability with trusted null origin](02-cors-trusted-null-origin.md)
 
 ## What I learned
 
