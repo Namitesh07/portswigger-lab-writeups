@@ -11,6 +11,7 @@ A shop might let a support agent look up an account and reserve account deletion
 - [Unprotected admin functionality](01-unprotected-admin-functionality.md)
 - [Unprotected admin functionality with unpredictable URL](02-unprotected-admin-functionality-with-unpredictable-url.md)
 - [User role controlled by request parameter](03-user-role-controlled-by-request-parameter.md)
+- [User role can be modified in user profile](04-user-role-can-be-modified-in-user-profile.md)
 
 ## What I learned
 
