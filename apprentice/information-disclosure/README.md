@@ -10,6 +10,7 @@ A product page can fail and still tell a visitor quite a lot about the shop. Iâ€
 
 - [Information disclosure in error messages](01-information-disclosure-in-error-messages.md)
 - [Information disclosure on debug page](02-information-disclosure-on-debug-page.md)
+- [Source code disclosure via backup files](03-source-code-disclosure-via-backup-files.md)
 
 ## What I learned
 
