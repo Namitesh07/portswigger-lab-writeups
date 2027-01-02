@@ -13,6 +13,7 @@ A shop might let a support agent look up an account and reserve account deletion
 - [User role controlled by request parameter](03-user-role-controlled-by-request-parameter.md)
 - [User role can be modified in user profile](04-user-role-can-be-modified-in-user-profile.md)
 - [User ID controlled by request parameter](05-user-id-controlled-by-request-parameter.md)
+- [User ID controlled by request parameter, with unpredictable user IDs](06-user-id-controlled-by-request-parameter-with-unpredictable-user-ids.md)
 
 ## What I learned
 
