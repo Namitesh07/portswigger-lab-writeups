@@ -7,6 +7,7 @@ I’m working through the Apprentice labs in PortSwigger’s [All labs catalogue
 | Topic | Question |
 | --- | --- |
 | [Access control](access-control/) | How does the shop decide who can view an account and who can delete it? |
+| [Authentication](authentication/) | What can the shop safely allow before a customer finishes signing in? |
 | [Clickjacking](clickjacking/) | How can a valid request trigger an action the user never meant to take? |
 | [Cross-origin resource sharing](cross-origin-resource-sharing/) | Which other pages can read my account details while I’m signed in? |
 | [Cross-site request forgery](cross-site-request-forgery/) | How does a shop protect an email change when the browser is already signed in? |
