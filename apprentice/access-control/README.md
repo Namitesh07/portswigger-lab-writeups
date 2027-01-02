@@ -15,6 +15,7 @@ A shop might let a support agent look up an account and reserve account deletion
 - [User ID controlled by request parameter](05-user-id-controlled-by-request-parameter.md)
 - [User ID controlled by request parameter, with unpredictable user IDs](06-user-id-controlled-by-request-parameter-with-unpredictable-user-ids.md)
 - [User ID controlled by request parameter with data leakage in redirect](07-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect.md)
+- [User ID controlled by request parameter with password disclosure](08-user-id-controlled-by-request-parameter-with-password-disclosure.md)
 
 ## What I learned
 
